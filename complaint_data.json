@@ -1,0 +1,46 @@
+[
+    {
+        "topic": "Military Conflict",
+        "brief": "At least 65 Nigerian soldiers were killed during jihadist raids in the northeastern region of Nigeria.",
+        "locations": [
+            "Nigeria"
+        ],
+        "sentiment_score": -0.9,
+        "votes": 2,
+        "subreddit": "india",
+        "original_title": "At least 65 Nigerian soldiers killed in jihadist raids in country\u2019s north-east"
+    },
+    {
+        "topic": "Legal Justice",
+        "brief": "A man who was framed in a POCSO case has been acquitted and set free after spending ten years in jail.",
+        "locations": [
+            "India"
+        ],
+        "sentiment_score": -0.4,
+        "votes": 6,
+        "subreddit": "indianews",
+        "original_title": "Man framed in POCSO case acquitted, set to walk free after a decade in jail"
+    },
+    {
+        "topic": "Delhi's comparative advantages",
+        "brief": "A query asking for specific features or qualities that make Delhi superior to other Indian cities.",
+        "locations": [
+            "Delhi"
+        ],
+        "sentiment_score": 0.1,
+        "votes": 1,
+        "subreddit": "delhi",
+        "original_title": "What is one thing that Delhi does better than any other city in India?"
+    },
+    {
+        "topic": "Lucknow Social Thread",
+        "brief": "A community discussion thread for general chit-chat, advice, rants, Q&A, meetups, and classifieds in Lucknow.",
+        "locations": [
+            "Lucknow"
+        ],
+        "sentiment_score": 0.0,
+        "votes": 2,
+        "subreddit": "lucknow",
+        "original_title": "Lucknow Social Thread [20260316]: Chit-Chat, Advice, Rants, Q&amp;A, Meetups, Classifieds, etc."
+    }
+]
